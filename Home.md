@@ -14,7 +14,11 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
 **2.2 Fiducial_Mark**
 
-    Fiducial mark, width 1mm, clearance 3mm
+    Fiducial mark, width 1mm, clearance 3mm,
+
+    fiducial marks are not defined by the standard, but support assembly
+
+    Type: Standard, No BOM
 
 **2.3 MC-LPC-10**
 
