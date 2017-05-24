@@ -6,9 +6,47 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
 ### 2. Schematic content:
 
-2.1 coming soon
+***
 
-2.2 coming soon
+**2.1 CC-LPC-10**
+
+FMC Low-pin count connector, 160 I/Os, female, mounted on carrier card
+
+**2.2 Fiducial_Mark**
+
+Fiducial mark, width 1mm, clearance 3mm
+
+**2.3 MC-LPC-10**
+
+FMC Low-pin count connector, 160 I/Os, male, mounted on mezzanine card
+
+**2.4 Mounting_Hole_2.2mm**
+
+Mounting hole, hole size 2.2 mm
+
+Mounting holes for connecting standoffs and screws of ruggedized modules
+
+Type: Standard, No BOM
+
+**2.5 Mounting_Hole_2.7mm**
+
+Mounting hole, hole size 2.7 mm
+
+Basic mounting holes for connecting standoffs and screws
+
+Type: Standard, No BOM
+
+**2.6 Primary_Thermal_Interface**
+
+Exposed copper pads for thermal interface of conduction cooled FMC modules
+
+Type: Net Tie
+
+**2.7 Secondary_Thermal_Interface**
+
+Exposed copper pads for thermal interface of conduction cooled FMC modules
+
+Type: Net Tie
 
 ### 3. PCB footprint content:
 
