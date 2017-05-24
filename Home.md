@@ -42,7 +42,7 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
 **2.6 Primary_Thermal_Interface**
 
-    Exposed copper pads for thermal interface of conduction cooled FMC modules,
+    Exposed copper pads for thermal interface of conduction cooled FMC modules (single width),
 
     the primary thermal interface is placed in region 1 and 3 of the module.
 
@@ -50,7 +50,7 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
 **2.7 Secondary_Thermal_Interface**
 
-    Exposed copper pads for thermal interface of conduction cooled FMC modules,
+    Exposed copper pads for thermal interface of conduction cooled FMC modules (single width),
 
     the (optional) secondary thermal interface spans region 1 to 3 of the module.
 
