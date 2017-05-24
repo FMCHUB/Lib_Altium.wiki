@@ -78,6 +78,10 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
     Type: Net Tie
 
+    Footprints:
+
+        Primary_Thermal_Interface: Primary thermal interfaces for FMC module
+
 **2.7 Secondary_Thermal_Interface**
 
     Exposed copper pads for thermal interface of conduction cooled FMC modules (single width),
@@ -85,6 +89,10 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
     the (optional) secondary thermal interface spans region 1 to 3 of the module.
 
     Type: Net Tie
+
+    Footprints:
+
+        Secondary_Thermal_Interface: Secondary thermal interfaces for FMC module
 
 ### 3. Planned updates
 
