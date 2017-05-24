@@ -12,6 +12,10 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
     FMC Low-pin count connector, 160 I/Os, female, mounted on carrier card
 
+    Footprints:
+
+        ASP-134603-10: 1.27mm PITCH SOCKET ARRAY ASSEMBLY, FEMALE, VITA 57 CONNECTOR (LPC)
+
 **2.2 Fiducial_Mark**
 
     Fiducial mark, width 1mm, clearance 3mm,
@@ -20,9 +24,19 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
     Type: Standard, No BOM
 
+    Footprints:
+
+        FIDUCIAL_MARK_DIAMOND: fiducial mark, diamond, 1 mm squared, 3 mm keep-out
+
+        FIDUCIAL_MARK_ROUND: fiducial mark, round, 1 mm diameter, 3 mm keep-out
+
 **2.3 MC-LPC-10**
 
     FMC Low-pin count connector, 160 I/Os, male, mounted on mezzanine card
+
+    Footprints:
+
+        ASP-134604-01: 1.27mm PITCH TERMINAL ARRAY ASSEMBLY, MALE, VITA 57 CONNECTOR (LPC)
 
 **2.4 Mounting_Hole_2.2mm**
 
@@ -32,6 +46,12 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
     Type: Standard, No BOM
 
+    Footprints:
+
+        Mounting_Hole_2.2mm: Mounting Hole, hole 2.2mm
+
+        Mounting_Hole_PLATED_2.2mm: Mounting Hole, hole 2.2mm, diameter 2.6mm, Keepout R 1.35mm, plated
+
 **2.5 Mounting_Hole_2.7mm**
 
     Mounting hole, hole size 2.7 mm
@@ -39,6 +59,16 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
     Basic mounting holes for connecting standoffs and screws
 
     Type: Standard, No BOM
+
+    Footprints:
+
+        Mounting_Hole_2.7mm: Mounting Hole, hole 2.7mm
+
+        Mounting_Hole_PLATED_2.7mm: Mounting Hole, hole 2.7mm, diameter 5.4mm, Keepout R 2.9mm, plated
+
+        Mounting_Hole_Plated_2.7mm-COVERED: Mounting Hole, hole 2.7mm, diameter 5.4mm, Keepout R 2.9mm, plated, covered with solder mask
+
+        Mounting_Hole_Plated_2.7mm - d3.1mm: Mounting Hole, hole 2.7mm, diameter 3.1mm, Keepout R 3.2mm, plated
 
 **2.6 Primary_Thermal_Interface**
 
