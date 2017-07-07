@@ -8,15 +8,23 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
 ***
 
-**2.1 CC-LPC-10**
+**2.1 CC-HPC-10**
+
+    FMC High-pin count connector, 400 I/Os, female, mounted on carrier card
+
+    Footprints:
+
+        ASP-134486-01: CC-HPC-10, 1.27mm PITCH SOCKET ARRAY ASSEMBLY, FEMALE, VITA 57 CONNECTOR
+
+**2.2 CC-LPC-10**
 
     FMC Low-pin count connector, 160 I/Os, female, mounted on carrier card
 
     Footprints:
 
-        ASP-134603-10: 1.27mm PITCH SOCKET ARRAY ASSEMBLY, FEMALE, VITA 57 CONNECTOR (LPC)
+        ASP-134603-01: CC-LPC-10, 1.27mm PITCH SOCKET ARRAY ASSEMBLY, FEMALE, VITA 57 CONNECTOR
 
-**2.2 Fiducial_Mark**
+**2.3 Fiducial_Mark**
 
     Fiducial mark, width 1mm, clearance 3mm,
 
@@ -30,13 +38,21 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
         FIDUCIAL_MARK_ROUND: fiducial mark, round, 1 mm diameter, 3 mm keep-out
 
-**2.3 MC-LPC-10**
+**2.4 MC-HPC-10**
+
+    FMC High-pin count connector, 400 I/Os, male, mounted on mezzanine card
+
+    Footprints:
+
+        ASP-134488-01: MC-HPC-10, 1.27mm PITCH TERMINAL ARRAY ASSEMBLY, MALE, VITA 57 CONNECTOR
+
+**2.5 MC-LPC-10**
 
     FMC Low-pin count connector, 160 I/Os, male, mounted on mezzanine card
 
     Footprints:
 
-        ASP-134604-01: 1.27mm PITCH TERMINAL ARRAY ASSEMBLY, MALE, VITA 57 CONNECTOR (LPC)
+        ASP-134604-01: MC-LPC-10, 1.27mm PITCH TERMINAL ARRAY ASSEMBLY, MALE, VITA 57 CONNECTOR
 
 **2.4 Mounting_Hole_2.2mm**
 
@@ -96,6 +112,4 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
 ### 3. Planned updates
 
-4.1. ANSI/VITA 57.1 HPC connectors
-
-4.2  ANSI/VITA 57.4-2016 FMC+ connectors
+**3.1  ANSI/VITA 57.4-2016 FMC+ connectors**
