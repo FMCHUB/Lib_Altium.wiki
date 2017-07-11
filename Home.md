@@ -3,6 +3,7 @@ This repository is managed by [FMCHUB](http://www.fmchub.com). It provides auxil
 ## Content
 ### 1. General information
 _Schematic and PCB footprint library for Altium Designer (Version 17)_
+![VITA 57 FMC Lib Altium](https://github.com/FMCHUB/FMCHUB.github.io/raw/master/appendix/VITA57_FMC_LIB_ALTIUM.jpg)
 
 ### 2. Library components:
 
@@ -54,7 +55,7 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
         ASP-134604-01: MC-LPC-10, 1.27mm PITCH TERMINAL ARRAY ASSEMBLY, MALE, VITA 57 CONNECTOR
 
-**2.4 Mounting_Hole_2.2mm**
+**2.6 Mounting_Hole_2.2mm**
 
     Mounting hole, hole size 2.2 mm
 
@@ -68,7 +69,7 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
         Mounting_Hole_PLATED_2.2mm: Mounting Hole, hole 2.2mm, diameter 2.6mm, Keepout R 1.35mm, plated
 
-**2.5 Mounting_Hole_2.7mm**
+**2.7 Mounting_Hole_2.7mm**
 
     Mounting hole, hole size 2.7 mm
 
@@ -86,7 +87,7 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
         Mounting_Hole_Plated_2.7mm - d3.1mm: Mounting Hole, hole 2.7mm, diameter 3.1mm, Keepout R 3.2mm, plated
 
-**2.6 Primary_Thermal_Interface**
+**2.8 Primary_Thermal_Interface**
 
     Exposed copper pads for thermal interface of conduction cooled FMC modules (single width),
 
@@ -98,7 +99,7 @@ _Schematic and PCB footprint library for Altium Designer (Version 17)_
 
         Primary_Thermal_Interface: Primary thermal interfaces for FMC module
 
-**2.7 Secondary_Thermal_Interface**
+**2.9 Secondary_Thermal_Interface**
 
     Exposed copper pads for thermal interface of conduction cooled FMC modules (single width),
 
