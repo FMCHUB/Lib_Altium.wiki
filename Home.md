@@ -93,7 +93,7 @@ _Schematic and PCB footprint library for Altium Designer (Version 17). The [demo
 
     the primary thermal interface is placed in region 1 and 3 of the module.
 
-    Type: Net Tie
+    Type: Standard (No BOM)
 
     Footprints:
 
@@ -105,7 +105,7 @@ _Schematic and PCB footprint library for Altium Designer (Version 17). The [demo
 
     the (optional) secondary thermal interface spans region 1 to 3 of the module.
 
-    Type: Net Tie
+    Type: Standard (No BOM)
 
     Footprints:
 
