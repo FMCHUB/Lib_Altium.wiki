@@ -2,7 +2,8 @@
 This repository is managed by [FMCHUB](http://www.fmchub.com). It provides auxiliary files for building system according to ANSI/VITA 57 FPGA Mezzanine Card (FMC) Standard with Altium Designer.
 ## Content
 ### 1. General information
-_Schematic and PCB footprint library for Altium Designer (Version 17). The [demoboard](https://github.com/FMCHUB/Lib_Altium/tree/master/Demoboard) shows [schematics](https://github.com/FMCHUB/Lib_Altium/raw/master/Demoboard/VITA_57_FMC_Lib_Demoboard_Schematic.pdf) and [footprints](https://github.com/FMCHUB/Lib_Altium/raw/master/Demoboard/VITA_57_FMC_Lib_Demoboard_PCB_Layers.pdf) of the components._
+_Schematic and PCB footprint library for Altium Designer (Version 17). The [demoboard](https://github.com/FMCHUB/Lib_Altium/tree/master/Demoboard) shows [schematics](https://github.com/FMCHUB/Lib_Altium/raw/master/Demoboard/VITA_57_FMC_Lib_Demoboard_Schematic.pdf) and [footprints](https://github.com/FMCHUB/Lib_Altium/raw/master/Demoboard/VITA_57_FMC_Lib_Demoboard_PCB_Layers.pdf) of the components. For now, 3D models of LPC and HPC connectors are equal._
+![VITA 57 FMC Lib Altium Demoboard](https://github.com/FMCHUB/Lib_Altium/raw/master/Demoboard/DEMOBOARD_PCB_3D_Print.jpg)
 ![VITA 57 FMC Lib Altium](https://github.com/FMCHUB/FMCHUB.github.io/raw/master/appendix/VITA57_FMC_LIB_ALTIUM.jpg)
 
 ### 2. Library components:
